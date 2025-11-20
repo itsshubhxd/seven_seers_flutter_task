@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "967952665914",
+    "project_id": "seven-seers-task",
+    "storage_bucket": "seven-seers-task.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:967952665914:android:7ea6ad8ec7a14b2e6e1403",
+        "android_client_info": {
+          "package_name": "com.example.seven_seers_task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBN0pSbo7aCSwkhu7ITl2hPmJVmqmlKaRg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
